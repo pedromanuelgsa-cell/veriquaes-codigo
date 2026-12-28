@@ -1,0 +1,57 @@
+# IA VQ inicio
+/ia-vq/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+/en/ai-vq/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+/fr/ia-vq/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+/pt/ia-vq/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+/de/ki-vq/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+/ar/ai-vq/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+# IA VQ fin
+
+# Cloudflare inicio
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(self), microphone=(self), geolocation=(self), payment=(), usb=(), serial=(), bluetooth=(), hid=(), browsing-topics=(), interest-cohort=()
+  Content-Security-Policy: object-src 'none'; base-uri 'self'; form-action 'self' https:; frame-ancestors 'self'; upgrade-insecure-requests
+/fonts/*
+  Cache-Control: public, max-age=2592000
+/icons/*
+  Cache-Control: public, max-age=2592000
+/js/vendor/*
+  Cache-Control: public, max-age=604800
+/js/ia/*
+  Cache-Control: public, max-age=604800
+# Cloudflare fin
+# VQ facil inicio
+/sw.js
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Cache-Control: no-cache
+# VQ facil fin
+# IA VQ caja inicio
+/ia-vq/caja
+  Document-Isolation-Policy: isolate-and-credentialless
+/ia-vq/caja.html
+  Document-Isolation-Policy: isolate-and-credentialless
+# IA VQ caja fin
+# Marco del buscador inicio
+/ia-vq/caja
+  ! Content-Security-Policy
+  Content-Security-Policy: object-src 'none'; base-uri 'self'; form-action 'self' https:; frame-ancestors 'self' https://buscar.veriquaes.com; upgrade-insecure-requests
+/ia-vq/caja.html
+  ! Content-Security-Policy
+  Content-Security-Policy: object-src 'none'; base-uri 'self'; form-action 'self' https:; frame-ancestors 'self' https://buscar.veriquaes.com; upgrade-insecure-requests
+# Marco del buscador fin

@@ -1,0 +1,34 @@
+{
+ "archivos": [
+  "js/billetera.js",
+  "js/billetera-ventana.js",
+  "js/identidad.js",
+  "js/vq-base.js",
+  "js/correo.js",
+  "js/nube.js",
+  "js/enviar.js",
+  "js/sello.js",
+  "js/vq-ots.js",
+  "js/escudo.js",
+  "js/escudo-motor.js",
+  "js/qr.js",
+  "js/vendor/vq-wallet-lib.min.js",
+  "js/vendor/vq-wallet-lib-LICENSES.txt",
+  "js/vendor/noble-schnorr.min.js",
+  "js/vendor/noble-curves-LICENSE.txt",
+  "js/vendor/bip39-english.js",
+  "descargas/VQPuente.mq5",
+  "_headers"
+ ],
+ "paginas": [
+  "billetera/index.html",
+  "identidad/index.html",
+  "correo/index.html",
+  "nube/index.html",
+  "enviar/index.html",
+  "sello/index.html",
+  "escudo/index.html",
+  "notas/index.html",
+  "mercados/index.html"
+ ]
+}

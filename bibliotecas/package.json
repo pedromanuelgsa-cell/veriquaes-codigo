@@ -1,0 +1,17 @@
+{
+  "name": "veriquaes-bibliotecas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "billetera": "esbuild vq-wallet-lib.entry.js --bundle --minify --format=iife --target=es2020 --legal-comments=none --outfile=vq-wallet-lib.min.js"
+  },
+  "dependencies": {
+    "@noble/curves": "2.5.0",
+    "@noble/hashes": "2.5.0",
+    "@scure/base": "2.5.1",
+    "@scure/bip32": "2.5.0",
+    "@scure/bip39": "2.5.0",
+    "@scure/btc-signer": "2.5.0"
+  },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
