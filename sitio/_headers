@@ -1,3 +1,25 @@
+# Audio a texto inicio
+/audio-a-texto/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+/en/audio-to-text/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+/fr/audio-en-texte/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+/pt/audio-em-texto/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+/de/audio-zu-text/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+/ar/audio-to-text/
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+/js/ia/voz/*
+  Cross-Origin-Embedder-Policy: credentialless
+# Audio a texto fin
 # IA VQ inicio
 /ia-vq/
   Cross-Origin-Opener-Policy: same-origin

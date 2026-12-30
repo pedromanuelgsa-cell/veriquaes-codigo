@@ -1,5 +1,10 @@
 # Fallas de seguridad corregidas
 
+## 30 de diciembre de 2026 (actualización del sitio)
+
+- Sin fallas de seguridad corregidas en esta versión. Se sumaron siete servicios nuevos al sitio y una invitación a donar en el Escudo. `HUELLAS.txt` tiene las huellas de la versión nueva.
+- `_headers` suma permisos de aislamiento para la página de audio a texto, que procesa el audio en tu equipo.
+
 ## 28 de diciembre de 2026 (revisión propia)
 
 - Control remoto de Mercados: con dos pestañas abiertas en la PC, una orden del celular podía salir dos veces. También se podía repetir una orden de los últimos 60 segundos al recargar la página.
